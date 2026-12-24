@@ -1,2 +1,28 @@
-# localnest
-LocalNest — Your files, your code, your server. Offline-first file app: dost ko file bhejo, video dikhao, ghar wala phone server banao.
+# LocalNest
+
+**Your files, your code, your server.**
+
+LocalNest ek offline-first file app hai. Apni photo, video aur files apne hi phone/server par rakho — kisi company ke cloud par nahi.
+
+## Download
+
+👉 **[LocalNest.apk download karo](https://github.com/manishlodh000-pixel/localnest/releases/latest)** — Releases mein sabse upar wali file.
+
+Install: APK download karo → file kholo → **Install** dabao. Purani version ho to usi ke upar **Update** karo, uninstall mat karo — data, code aur contacts bache rahenge.
+
+## Kya-kya hai app mein
+
+- **Apna account + unique code** — code phone number ki tarah kaam karta hai. Dost naam se save karega, naam tap karke file bhej sakte ho
+- **Dost ko file bhejo** — paas ho to bina internet, seedha phone-se-phone. Door ho to internet se, file band (encrypted) hokar jati hai
+- **Video Watch** — dost tumhari video app ke andar dekh sakta hai, download kiye bina. File tumhare phone par hi rehti hai, sharing kabhi bhi band kar sakte ho
+- **Advanced video player** — speed 0.25x–3x, slide karke aage-peeche, brightness/volume slide, double-tap ±10 second, subtitles, PiP aur bahut kuch
+- **My Home Server** — ghar par pada dusra phone tumhara server. Files wahan, aur tum kahin se bhi access karo
+- **Pendrive / Memory Card** — files pendrive par, phone mein sirf code
+- **Bina internet chalti hai** — account, code, dost list, files sab phone mein save
+- **14 bhashayein** — Hinglish, English, हिन्दी, मराठी, বাংলা, తెలుగు, தமிழ், ಕನ್ನಡ, മലയാളം, ગુજરાતી, ਪੰਜਾਬੀ, اردو, ଓଡ଼ିଆ, অসমীয়া
+
+## Dhyan do
+
+- App Android 7.0 ya usse naye phone par chalti hai
+- Door wale dost ko file/video bhejne ke liye internet chahiye, paas wale ke liye nahi
+- Apna password aur recovery key kisi ko mat do
